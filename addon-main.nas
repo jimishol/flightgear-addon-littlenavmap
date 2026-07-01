@@ -67,10 +67,25 @@ var main = func( addon ) {
 
     var buildAiShortListGenerator = func() {
 
+        # --- BEGIN AIRCRAFT MODEL FALLBACK LOGIC ---
+        var icao_type = getprop("/aircraft/icao/type");
+        
+        # If ICAO type is missing or empty, fall back to /sim/aircraft
+        if (icao_type == nil or icao_type == "") {
+            icao_type = getprop("/sim/aircraft");
+            if (icao_type == nil) {
+                icao_type = "Unknown";
+            }
+        }
+        
+        # Save the result to a new custom property that the XML protocol can read
+        setprop("/addons/by-id/com.slawekmikula.flightgear.LittleNavMap/aircraft-model", icao_type);
+        # --- END AIRCRAFT MODEL FALLBACK LOGIC ---
+
         # fetch AI aircraft list
         var aircraft_list = props.globals.getNode("/ai/models").getChildren("aircraft");
         var items = "";
-
+        
         foreach(var ai_aircraft; aircraft_list){
             var item = "";
             item = item ~ ai_aircraft.getNode("callsign").getValue() ~ "^";

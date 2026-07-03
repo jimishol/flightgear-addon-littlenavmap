@@ -100,25 +100,25 @@
 	    <chunk>  
 	        <name>engineRunning 0 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/engines/engine[0]/running</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>engineRunning 1 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/engines/engine[1]/running</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>engineRunning 2 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/engines/engine[2]/running</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>engineRunning 3 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/engines/engine[3]/running</node>  
 	    </chunk>
 
@@ -149,25 +149,25 @@
 	    <chunk>  
 	        <name>fuelTankSelected 0 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/consumables/fuel/tank[0]/selected</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>fuelTankSelected 1 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/consumables/fuel/tank[1]/selected</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>fuelTankSelected 2 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/consumables/fuel/tank[2]/selected</node>  
 	    </chunk>
 	    <chunk>  
 	        <name>fuelTankSelected 3 = false</name>  
 	        <format>%d</format>  
-	        <type>bool</type>  
+	        <type>int</type>  
 	        <node>/consumables/fuel/tank[3]/selected</node>  
 	    </chunk>
 
